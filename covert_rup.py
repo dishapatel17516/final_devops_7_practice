@@ -6,5 +6,5 @@ def currency(inr):
 
 if __name__ == "__main__":
     inr = int(sys.argv[1])
-    usd = currancy(inr)
+    usd = currency(inr)
     print("inr to usd is : ", usd)
